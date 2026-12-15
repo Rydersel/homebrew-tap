@@ -1,8 +1,8 @@
 cask "candela" do
-  version "1.0.6"
-  sha256 "a8e8c2199e01d4001d6721c41bdf1181bfb75533847115797c1cb3d0cdcbe158"
+  version "1.0.7"
+  sha256 "db02786062def405b11aeb251994a90a2fd3b64e2ee2681565348ef18da22ff3"
 
-  url "https://github.com/Rydersel/Candela/releases/download/v#{version}/Candela-#{version}.1.dmg"
+  url "https://github.com/Rydersel/Candela/releases/download/v#{version}/Candela-#{version}.dmg"
   name "Candela"
   desc "Looks after your displays: panel health, burn-in protection, everyday controls"
   homepage "https://candela.fyi/"
