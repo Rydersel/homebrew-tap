@@ -1,6 +1,6 @@
 cask "candela" do
-  version "1.0.7"
-  sha256 "db02786062def405b11aeb251994a90a2fd3b64e2ee2681565348ef18da22ff3"
+  version "1.1.0"
+  sha256 "0abb61a29afde1b3286e98ae49f317856faca61da818680650f854402511ab42"
 
   url "https://github.com/Rydersel/Candela/releases/download/v#{version}/Candela-#{version}.dmg"
   name "Candela"
